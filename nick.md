@@ -4,9 +4,9 @@ Applied AI practitioner in Zurich. 18 years in international banking, then start
 
 ## Trainings
 - Public masterclass "How to set up AI agents with Claude and GPT" (EN, 3 h, no coding). Next one Jan–Feb 2027, dates coming soon: join the waiting list on the Trainings page.
-- Private AI programmes for Executives and leadership teams (1:1, small groups, in-house lectures for 3–15).
+- Private AI programmes for Executives and leadership teams (1:1 or 1:2, groups of 3 to 10).
 - Digicomp Academy: "IT Service Management und GenAI" (DE, 2 days), next run 10–17 Dec 2026.
-- Prices (CHF, per person per hour unless noted): group online 120 (up to 10, Zoom; 240 per 2-h session + 120 for homework review and feedback); group in person 170 (340 per 2-h session + 170 for homework review); private 250 per hour (1–2 people, individual plan). Follow-ups on demand. Overview PDF https://nickgushchin.github.io/docs/Nick-Gushchin_AI-for-Executives.pdf
+- Prices (CHF, per person per hour unless noted): group online 120 (3 to 10, Zoom; session 1, 2–2.5 h: 240; session 2, homework review, 1–1.5 h: 120); group in person 170 (340 + 170); private 250 per hour (up to 2 people, individual plan). Two sessions, 3–4 h in total; follow-ups on demand. Overview PDF https://nickgushchin.github.io/docs/Nick-Gushchin_AI-for-Executives.pdf
 
 ## AI Projects
 - JAI: personal AI agent built on OpenClaw, tailored to Nick's work (ideas, preparation, marketing, coding, testing, communication, family arrangements). Maintains this site.
