@@ -1,0 +1,16 @@
+# Nick Gushchin
+
+> Applied AI practitioner in Zurich, Switzerland. 18 years in international banking, then started over: builds with AI, teaches it to executives and teams, and leads AI transformation in a Swiss industrial company. Founder of Head of AI Club Zurich. Creator of Ygor, a private on-device AI app for iPhone.
+
+## Full profile
+- [Nick's profile for AI agents (Markdown)](https://nickgushchin.github.io/nick.md): trainings, prices, AI projects, talks, insights, path and contact, kept in step with the website.
+
+## Key pages
+- [Website (My AI Blog)](https://nickgushchin.github.io/): Trainings, AI Projects, Speaking, Insights, My path, T.JAI (public AI twin), Contact.
+- [AI for Executives overview (PDF)](https://nickgushchin.github.io/docs/Nick-Gushchin_AI-for-Executives.pdf): training formats and prices.
+- [Ygor](https://ygor.app/): private AI app; AI runs on the iPhone, no account, no server. [App Store](https://apps.apple.com/app/id6812893198)
+
+## Elsewhere
+- [LinkedIn](https://www.linkedin.com/in/nickgushchin/)
+- [GitHub](https://github.com/nickgushchin)
+- [X](https://x.com/nickgushchin)

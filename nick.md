@@ -10,7 +10,7 @@ Applied AI practitioner in Zurich. 18 years in international banking, then start
 
 ## AI Projects
 - JAI: personal AI agent built on OpenClaw, tailored to Nick's work (ideas, preparation, marketing, coding, testing, communication, family arrangements). Maintains this site.
-- Ygor (renamed from Krugozore iOS in Oct 2026), private AI app for iPhone, iPad and Mac: AI runs on your device and your data stays there, no cloud servers, no cloud storage; free local models built in. Coming soon. https://ygor.app
+- Ygor (renamed from Krugozore iOS in Oct 2026), private AI app for iPhone, iPad and Mac: AI runs on your device and your data stays there, no cloud servers, no cloud storage; free local models built in. On the App Store. https://ygor.app
 - Krugozore GPT AI chatbot on Telegram (since 2023): 110K users in total, 30K monthly at peak, now 1–2K monthly and 100–200 daily. Python, virtual machines, PostgreSQL, multiple LLMs. https://t.me/Krugozore_ai_chatbot
 - GAF, Generative AI Factory: open-source skill for setting up your own AI factory for building digital products (community ideas reviewed, built and shipped by scheduled AI roles). Tested in Knight Duel and the Ygor app. https://gaf-site.vercel.app · https://github.com/nickgushchin/gaf
 - Mondrian Code: open-source writing system (MIT) in Mondrian's five colours: text in ten scripts (Latin incl. African languages, Cyrillic, Chinese, Korean, Japanese, Arabic, Hebrew, Greek, Hindi, Amharic) becomes a square painting that can be read back in four directions; built on the ideas of Huffman coding, ZIP, UTF-8 and LLM tokenizers. Oct 2026. The page opens with a 2-minute explainer video. https://nickgushchin.github.io/mondrian-code/ · https://github.com/nickgushchin/mondrian-code
