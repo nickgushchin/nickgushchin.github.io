@@ -24,7 +24,7 @@ Applied AI practitioner in Zurich. 18 years in international banking, then start
 - Jury: Hack Apertus Basel, 4–5 Dec 2026 — jury member and challenge provider for SFS; Alpine Descent, a team on the SFS challenge, won (https://www.linkedin.com/feed/update/urn:li:activity:7535641810694524928/). The Ventures Award Switzerland 2026, Zurich — jury member for the startup awards (https://www.linkedin.com/posts/nickgushchin_theventures-theventuresswitzerland-startupawards-activity-7442212524755845120-2Q9L).
 
 ## Insights
-- Interviews: State of AI (US, Dec 2026) on employee fluency, ROI and AI architecture (https://www.thestateofai.com/news/nick-gushchin-sfs-ai-transformation-strategy); ZHAW research interview with Roman Schöneboom, AI agents in university processes (Nov 2026, unpublished); Sander Recommends (2026); DDDM.FM with Lukasz Schab, "Managing people — and AI" (Oct 2026, https://lnkd.in/p/eHuDnyxC); Beyond Coding Podcast #177 (Sep 2024).
+- Interviews: State of AI (US, Dec 2026) on employee fluency, ROI and AI architecture (https://www.thestateofai.com/news/nick-gushchin-sfs-ai-transformation-strategy); ZHAW research interview with Roman Schöneboom, agentic design in practice (Nov 2026, unpublished); Sander Recommends (2026); DDDM.FM with Lukasz Schab, "Managing people — and AI" (Oct 2026, https://lnkd.in/p/eHuDnyxC); Beyond Coding Podcast #177 (Sep 2024).
 - Key ideas: the atomic AI company; the model is not your advantage; tools vs. skills.
 
 ## Contact
